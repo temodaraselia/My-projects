@@ -1,0 +1,75 @@
+body {
+    background-color: rgb(2, 7, 15);
+}
+
+.ba-ne {
+    background-color: rgb(8, 22, 46);
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+
+}
+
+.bn {
+    color: white;
+    font-size: 25px;
+    background-color: transparent;
+    border: 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+    top: 20px;
+    transition: 0.3s;
+
+}
+
+
+.bn:hover {
+    color: red;
+
+}
+
+.echo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+   
+
+
+}
+
+.echo-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    left: 200px;
+    gap: 100px;
+
+}
+
+
+.et1 {
+    color: white;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: 0.3s;
+
+}
+
+.et1:hover {
+    color: red;
+}
+
+.et {
+    color: white;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: 0.3s;
+
+}
+
+.et:hover {
+    color: red;
+}

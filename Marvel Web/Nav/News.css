@@ -1,0 +1,40 @@
+.news-box {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+
+
+}
+
+.nw {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+}
+
+.n {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    color: rgb(87, 87, 87);
+    transition: 0.3s;
+
+
+}
+.n:hover {
+    color: red;
+}
+
+.n1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    transition: 0.3s;
+
+
+}
+
+.n1:hover {
+    color: red;
+}

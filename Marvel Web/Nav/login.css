@@ -1,0 +1,111 @@
+body {
+    background: radial-gradient(circle,red,black);
+
+
+}
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+
+}
+.d {
+    border-radius: 15px;
+    position: relative;
+    left: 50px;
+}
+.login {
+    width: 570px;
+    height: 550px;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.t1 {
+    font-size: 35px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+    left: 50px;
+
+}
+
+.t2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    color:  rgb(31, 33, 51);
+    position: relative;
+    left: 50px;
+
+}
+.int {
+    background-color: rgb(212, 212, 212);
+    border: 0px;
+    border-radius: 5px;
+    width: 500px;
+    height: 50px;
+
+
+}
+
+.input {
+    position: relative;
+    left: 50px;
+
+
+}
+.submit {
+    color: white;
+    background-color: red;
+    border: 0px;
+    border-radius: 1cm;
+    width: 500px;
+    height: 50px;
+    font-size: 30px;
+    transition: 0.3s;
+
+
+}
+
+.submit:hover {
+    background-color: rgb(163, 0, 0);
+    transform: scale(1.1);
+
+
+}
+
+.t3 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    color:  rgb(0, 0, 0);
+    position: relative;
+    left: 50px;
+
+}
+
+
+.t4 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    color:  rgb(64, 64, 66);
+    position: relative;
+    left: 50px;
+
+}
+.line {
+    width: 500px;
+    height: 1px;
+    background-color: rgb(201, 201, 201);
+    border-radius: 15px;
+    position: relative;
+    left: 50px;
+
+
+}

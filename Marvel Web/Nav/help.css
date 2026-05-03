@@ -1,0 +1,29 @@
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+p {
+    color: rgb(63, 63, 63);
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+}
+
+
+.search {
+    width: 612px;
+    height: 49px;
+    position: relative;
+    bottom: 112px;
+}
+.s {
+    position: relative;
+    bottom: 160px;
+    left: 280px;
+
+}

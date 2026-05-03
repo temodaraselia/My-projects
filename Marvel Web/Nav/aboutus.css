@@ -1,0 +1,24 @@
+#container {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 250px;
+    top: 50px;
+    gap: 10px;
+
+
+
+}
+
+#t1 {
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 35px;
+
+}
+
+#t2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+
+}
